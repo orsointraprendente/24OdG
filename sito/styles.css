@@ -334,4 +334,16 @@ footer{border-top:1px solid var(--line);padding:56px 0 32px;}
 .cd-lbl{display:block;color:var(--cream-dim);font-size:0.72rem;text-transform:uppercase;letter-spacing:0.05em;margin-top:2px;}
 @media (max-width:480px){ .cd-box{min-width:48px;} .cd-num{font-size:1.4rem;} }
 
+/* date edizione */
+.edition-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:8px;}
+@media (max-width:760px){ .edition-grid{grid-template-columns:1fr;} }
+.edition{display:flex;align-items:center;gap:24px;border:1px solid var(--line);padding:28px;background:var(--night-900);}
+.edition-logo{width:130px;height:130px;flex:0 0 auto;}
+.edition-date{font-family:var(--serif);color:var(--gold);font-size:1.6rem;margin:6px 0 2px;}
+.edition-sub{color:var(--cream-dim);font-size:0.95rem;margin:0 0 16px;}
+@media (max-width:480px){
+  .edition{flex-direction:column;text-align:center;}
+  .edition-logo{width:110px;height:110px;}
+}
+
 @media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto;} }
